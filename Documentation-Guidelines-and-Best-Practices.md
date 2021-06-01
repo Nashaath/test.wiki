@@ -1,0 +1,1 @@
+This guide provides a comprehensive overview of the general voice, tone, content style, and text formatting to follow when contributing to docs.
