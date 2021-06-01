@@ -6,7 +6,7 @@
 
 * The common types of lists we generally use are bulleted lists and numbered lists.
 
-#### Bulleted lists
+### Bulleted lists
 
 * Use a bulleted list for items that have something in common but don’t need to appear in a particular order. <br>
  For example, <br>
