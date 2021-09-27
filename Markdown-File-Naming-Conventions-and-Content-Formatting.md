@@ -1,4 +1,20 @@
-It is necessary to follow a consistent text-formatting approach to help users find and interpret information easily. This page describes the text-formatting guidelines to follow across all Choreo-related content. 
+This page describes the standard file naming convention and text-formatting guidelines to follow across all Choreo-related content to maintain consistency. 
+
+## File naming convention 
+
+Use meaningful file names and always specify the file name in [kebab case or hyphen-separated style](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles).
+
+For example,
+
+* get-started.md
+* work-with-triggers.md
+
+> Try to keep the file name and the markdown content main title consistent. For example, If the file name is key-concepts.md, the markdown content main title would be Key Concepts.
+
+
+
+## Text-formatting guidelines 
+
 
  |        **Element**          |   **Convention**   |                     **Example**                   |
  |-----------------------------|--------------------|---------------------------------------------------|
