@@ -1,6 +1,6 @@
 It is important to follow a consistent style to create content that looks professional. This page describes the style to follow across all Choreo-related content.
 
-Note: The guidelines given here are based on the Google developer documentation style guide. If you want to learn detailed information about any specific aspect of writing, see the [Google developer documentation style guide](https://developers.google.com/style)
+>> The guidelines here are based on the Google developer documentation style guide. If you want to learn detailed information about any specific aspect of writing, see the [Google developer documentation style guide](https://developers.google.com/style)
 
 ## Voice and tone 
 
