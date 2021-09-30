@@ -1,6 +1,6 @@
 # [Add an appropriate title]
 
-Add an introduction for the feature. It can be a brief paragraph or two that summarizes the purpose and function of the feature. Start with a one to two-sentence summary of what the feature does and what problem it solves. The introduction should answer the questions: "What does this feature do?" and "Why would I use it?" If your feature has a range of functionality, you can briefly mention them here and go into detail later in the subsequent sections.
+Add an introduction for the feature. It can be a brief paragraph or two that summarizes the purpose and function of the feature. Start with a one to two-sentence summary of what the feature does and what problem it solves. The introduction should answer the questions: "What does this feature do?" and "Why would I use it?" If the feature has a range of functionality, you can briefly mention those here and go into detail later in the subsequent sections.
 
 ## [Add an appropriate section title if necessary]
 
